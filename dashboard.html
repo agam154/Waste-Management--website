@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | EcoLoop</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="logo" href="index.html">♻ EcoLoop</a>
+  <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="collection.html">Request</a><a href="dashboard.html" aria-current=page>Dashboard</a><a href="contact.html">Contact</a></nav>
+  <button id="theme" aria-label="Toggle dark mode">◐</button>
+</header>
+<main id="main">
+<section><h1>Dashboard</h1><p>Sample data. Pending requests include those saved in this browser.</p>
+<div class="grid"><div class="card"><b class="num" id="total"></b><p>Total waste collected (kg)</p></div><div class="card"><b class="num" id="recycled"></b><p>Recycled waste (kg)</p></div><div class="card"><b class="num" id="pending"></b><p>Pending collection requests</p></div></div>
+<h2>Waste by category</h2><div id="bars" class="card"></div>
+<p><button class="btn" id="simulate">Simulate a collection</button> <button class="btn alt" id="reset">Reset sample data</button></p></section>
+</main>
+<footer>
+  <p><b>EcoLoop</b>: Smart Waste Management (college demo project)</p>
+  <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="collection.html">Request</a><a href="dashboard.html" aria-current=page>Dashboard</a><a href="contact.html">Contact</a></nav>
+</footer>
+<button id="top" aria-label="Back to top">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

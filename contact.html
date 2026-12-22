@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | EcoLoop</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="logo" href="index.html">♻ EcoLoop</a>
+  <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="collection.html">Request</a><a href="dashboard.html">Dashboard</a><a href="contact.html" aria-current=page>Contact</a></nav>
+  <button id="theme" aria-label="Toggle dark mode">◐</button>
+</header>
+<main id="main">
+<section><h1>Contact us</h1>
+<p>Email: <a href="mailto:hello@ecoloop.example">hello@ecoloop.example</a><br>Phone: +91 00000 00000<br>Address: Your college address</p>
+<p class="social"><a href="https://facebook.com" aria-label="Facebook">f</a><a href="https://instagram.com" aria-label="Instagram">◎</a><a href="https://x.com" aria-label="X">𝕏</a><a href="https://linkedin.com" aria-label="LinkedIn">in</a></p>
+<form id="contact" novalidate><label for="name">Your name</label><input id="name" name="name" type="text" required><small class="error"></small><label for="email">Email address</label><input id="email" name="email" type="email" required><small class="error"></small><label for="message">Message</label><textarea id="message" name="message" rows="3" required></textarea><small class="error"></small><p class="note">Demo only: messages are not sent.</p><button class="btn">Send message</button></form></section>
+</main>
+<footer>
+  <p><b>EcoLoop</b>: Smart Waste Management (college demo project)</p>
+  <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="collection.html">Request</a><a href="dashboard.html">Dashboard</a><a href="contact.html" aria-current=page>Contact</a></nav>
+</footer>
+<button id="top" aria-label="Back to top">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
